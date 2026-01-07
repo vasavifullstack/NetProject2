@@ -33,12 +33,12 @@ namespace Introduction.Controllers
 
 
 
-        //https://localhost:7246/api/EmployeeV1   - endpoint   = http method + path
+        //https://localhost:7246/api/EmployeeV2  - endpoint   = http method + path
 
 
         /// api/EmployeeV1/GetEmployee1 ---- uri of resource-----
         [HttpGet]
-        [Route("GetEmployee1")]   //https://localhost:7246/api/EmployeeV1/GetEmployee1
+        [Route("GetEmployee1")]   //https://localhost:7246/api/EmployeeV2/GetEmployee1
         public string GetEmployeeName_1()
         {
             return "Yarramachu Vasavi reddy";
@@ -49,7 +49,7 @@ namespace Introduction.Controllers
 
         /// api/EmployeeV1/GetEmployee2 ---- uri of resource-----
         [HttpGet]
-        [Route("GetEmployee2")]  ////https://localhost:7246/api/EmployeeV1/GetEmployee2
+        [Route("GetEmployee2")]  ////https://localhost:7246/api/EmployeeV2/GetEmployee2
         public string GetEmployeeName_2()
         {
             return "sreenu reddy";

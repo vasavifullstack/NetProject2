@@ -64,12 +64,12 @@ namespace Introduction.Controllers
 
 
         /// api/EmployeeV1/GetEmployee1 ---- uri of resource-----
-        //[HttpGet]
-        //[Route("GetEmployee2")]  ////https://localhost:7246/api/EmployeeV1/GetEmployee2
-        //public  string GetEmployeeName_2()
-        //{
-        //    return "Peter";
-        //}
+        [HttpGet]
+        [Route("GetEmployee2")]  ////https://localhost:7246/api/EmployeeV1/GetEmployee2
+        public  string GetEmployeeName_2()
+        {
+           return "Peter";
+        }
 
 
 
